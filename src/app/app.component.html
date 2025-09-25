@@ -1,0 +1,12 @@
+<main>
+  <app-learning-resources />
+
+  <hr />
+
+  <app-auth />
+
+  <p *appAuthDirective="'admin'" class="protected-content admin">Admin Should See This!</p>
+  <p *appAuthDirective="'user'" class="protected-content authenticated">User Should See This!</p>
+  <p *appAuthDirective="'guest'" class="protected-content unauthenticated">Guest Should See This!</p>
+
+</main>
